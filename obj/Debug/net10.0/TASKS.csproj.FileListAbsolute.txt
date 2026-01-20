@@ -1,0 +1,14 @@
+C:\Users\Admin\Desktop\C# projects\HOMEWORKW3 1\TASKS\bin\Debug\net10.0\TASKS.exe
+C:\Users\Admin\Desktop\C# projects\HOMEWORKW3 1\TASKS\bin\Debug\net10.0\TASKS.deps.json
+C:\Users\Admin\Desktop\C# projects\HOMEWORKW3 1\TASKS\bin\Debug\net10.0\TASKS.runtimeconfig.json
+C:\Users\Admin\Desktop\C# projects\HOMEWORKW3 1\TASKS\bin\Debug\net10.0\TASKS.dll
+C:\Users\Admin\Desktop\C# projects\HOMEWORKW3 1\TASKS\bin\Debug\net10.0\TASKS.pdb
+C:\Users\Admin\Desktop\C# projects\HOMEWORKW3 1\TASKS\obj\Debug\net10.0\TASKS.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Admin\Desktop\C# projects\HOMEWORKW3 1\TASKS\obj\Debug\net10.0\TASKS.AssemblyInfoInputs.cache
+C:\Users\Admin\Desktop\C# projects\HOMEWORKW3 1\TASKS\obj\Debug\net10.0\TASKS.AssemblyInfo.cs
+C:\Users\Admin\Desktop\C# projects\HOMEWORKW3 1\TASKS\obj\Debug\net10.0\TASKS.csproj.CoreCompileInputs.cache
+C:\Users\Admin\Desktop\C# projects\HOMEWORKW3 1\TASKS\obj\Debug\net10.0\TASKS.dll
+C:\Users\Admin\Desktop\C# projects\HOMEWORKW3 1\TASKS\obj\Debug\net10.0\refint\TASKS.dll
+C:\Users\Admin\Desktop\C# projects\HOMEWORKW3 1\TASKS\obj\Debug\net10.0\TASKS.pdb
+C:\Users\Admin\Desktop\C# projects\HOMEWORKW3 1\TASKS\obj\Debug\net10.0\TASKS.genruntimeconfig.cache
+C:\Users\Admin\Desktop\C# projects\HOMEWORKW3 1\TASKS\obj\Debug\net10.0\ref\TASKS.dll
